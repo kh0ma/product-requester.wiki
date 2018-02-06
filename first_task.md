@@ -1,11 +1,11 @@
 ### Create domain entities:
 *Product:*
---  *name*
--- *price*
--- *description*
+-  *name*
+- *price*
+- *description*
 
 *Product category:*
--- *name*
--- *description*
+- *name*
+- *description*
 
 ### Implement CRUD
