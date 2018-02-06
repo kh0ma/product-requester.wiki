@@ -9,4 +9,4 @@ Here we include basical information about project and tasks.
 *  Liquibase
 
 ## Tasks: 
-*  [First (02/06/2018)](First task)
+*  [First (02/06/2018)](First-task)
