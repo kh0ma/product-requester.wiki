@@ -1,5 +1,5 @@
 ## Project
-[Home](home)
+[Home](/)
 
 ## Help links
 
