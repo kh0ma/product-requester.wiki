@@ -1,0 +1,1 @@
+[A good presentation of dropwizard features (with Spring context)](https://www.slideshare.net/JacekFurmankiewicz/dropwizard-spring)
