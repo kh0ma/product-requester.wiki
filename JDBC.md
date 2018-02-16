@@ -1,0 +1,1 @@
+[MySQL Types to Java](https://dev.mysql.com/doc/connector-j/5.1/en/connector-j-reference-type-conversions.html)
