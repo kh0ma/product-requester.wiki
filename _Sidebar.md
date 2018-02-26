@@ -3,6 +3,7 @@
 
 Tasks:
 1. [First task](First-task)
+1. [Second task](Second-task)
 
 ## Help links
 * [Dropwizard](dropwizard)
