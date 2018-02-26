@@ -10,4 +10,4 @@ Here we include basical information about project and tasks.
 
 ## Tasks: 
 *  [First  (02/06/2018)](First-task)
-*  [Second (02/26/2018)](Second-task)
+*  [Second (02/20/2018)](Second-task)
