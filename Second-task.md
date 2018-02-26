@@ -1,4 +1,4 @@
-## Second task (02/26/2018)
+## Second task (02/20/2018)
 ### Create domain entities:
 *Bill Cycle:*
 - *status: `DRAFT, ACTIVE, COMPLETED`*
