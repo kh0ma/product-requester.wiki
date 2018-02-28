@@ -11,3 +11,4 @@ Tasks:
 * [Spring](Spring)
 * [JDBC](JDBC)
 * [GIT](Git)
+* [DTO](Dto)
