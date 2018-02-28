@@ -1,0 +1,1 @@
+* [Good explanation of project structure in java](https://softwareengineering.stackexchange.com/a/323746)
