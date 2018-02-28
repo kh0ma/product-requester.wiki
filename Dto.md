@@ -1,1 +1,1 @@
-* [Good Explonation of DTO usage](https://stackoverflow.com/a/36175349/6931627)
+* [Good Explanation of DTO usage](https://stackoverflow.com/a/36175349/6931627)
