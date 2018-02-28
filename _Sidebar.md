@@ -12,4 +12,4 @@ Tasks:
 * [JDBC](JDBC)
 * [GIT](Git)
 * [DTO](Dto)
-* [Project Structure](Project Structure)
+* [Project Structure](Project-Structure)
