@@ -13,3 +13,4 @@ Tasks:
 * [GIT](Git)
 * [DTO](Dto)
 * [Project Structure](Project-Structure)
+* [Deployment](Deployment)
