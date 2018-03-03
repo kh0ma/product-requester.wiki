@@ -1,1 +1,2 @@
-[Simple Spring JDBC](http://www.codejava.net/frameworks/spring/spring-jdbc-template-simple-example)
+* [Simple Spring JDBC](http://www.codejava.net/frameworks/spring/spring-jdbc-template-simple-example)
+* [Generic in Spring 4](https://spring.io/blog/2013/12/03/spring-framework-4-0-and-java-generics) [Another one](https://blog.jayway.com/2013/11/03/spring-and-autowiring-of-generic-types/)
