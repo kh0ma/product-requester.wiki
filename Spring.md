@@ -1,3 +1,3 @@
 * [Simple Spring JDBC](http://www.codejava.net/frameworks/spring/spring-jdbc-template-simple-example)
 * [Generic in Spring 4](https://spring.io/blog/2013/12/03/spring-framework-4-0-and-java-generics) | [Another one](https://blog.jayway.com/2013/11/03/spring-and-autowiring-of-generic-types/)
-* [How Does Spring Data Create an instances of our Repositories](How-Does-Spring-Data-Create-an-instances-of-our-Repositories)
+* [How Does Spring Data Create an instances of our Repositories](How-Does-Spring-Data-Create-an-instances-of-our-Repositories) | [Java Proxy](http://samolisov.blogspot.com/2010/04/proxy-java.html)
